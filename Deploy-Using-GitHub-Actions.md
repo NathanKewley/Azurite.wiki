@@ -125,9 +125,10 @@ jobs:
         python -m pip install --upgrade pip
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
+    # This will need to be built from source as per the main project readme.md for now not pip package is published
     - name: Install azurite
       run: |
-        pip install azurite # This will need to be built from source as per the main project readme.md for now not pip package is published
+        pip install azurite
 
     - name: Deploy
       run: |
