@@ -127,7 +127,7 @@ jobs:
 
     - name: Install azurite
       run: |
-        pip install azurite
+        pip install azurite # This will need to be built from source as per the main project readme.md for now not pip package is published
 
     - name: Deploy
       run: |
