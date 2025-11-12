@@ -1,1 +1,1 @@
-Welcome to the Azurite wiki!
+[azurite](https://github.com/NathanKewley/azurite) is an orchestration tool for deploy [Azure Bicep](https://github.com/Azure/bicep) templates into Azure. azurite makes it easy to re-use bicep templates across Subscriptions and Resource Groups. azurite also makes it easy to use deployment outputs as inputs for other deployments. 
