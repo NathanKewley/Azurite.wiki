@@ -39,8 +39,6 @@ This block of JSON will be added as a single secret: `AZURE_CREDENTIALS`
 
 You will also need to add the Subscription ID as a separate credential as well
 
-![](/images/github_blog_secrets.png)
-
 ### Assign Permissions to Azure Ad App Registration
 Lastly you will need to assign appropriate permissions to the Azure App Registration. Do this from the Azure portal for each subscription you will be deploying into:
 * Select `Subscription` -> `IAM` -> `Role Assignments`
@@ -55,7 +53,7 @@ In this instance I have given `Contributor` access each subscription. In most ca
 
 As with all azurite projects we need a `configuration` and `bicep` folder. If you are not familiar with this I suggest you check out the [orchestrate-azure-bicep-deploys-with-azurite](https://nathan.kewley.me/2021-04-20-orchestrate-azure-bicep-deploys-with-azurite/) post. 
 
-For this instance lets say we have a small project just like the [azurite-sample-project](https://github.com/NathanKewley/azurite-sample-project), which is structured like the following:
+For this instance lets say we have a small project just like the [azurite-sample-project](https://github.com/NathanKewley/azurite-sample-project), which is structured something like the following:
 ```
 azurite-sample-project
 ├── README.md
