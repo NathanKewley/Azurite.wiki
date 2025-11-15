@@ -51,7 +51,7 @@ In this instance I have given `Contributor` access each subscription. In most ca
 
 ## Setting up the project
 
-As with all azurite projects we need a `configuration` and `bicep` folder. If you are not familiar with this I suggest you check out the [orchestrate-azure-bicep-deploys-with-azurite](https://nathan.kewley.me/2021-04-20-orchestrate-azure-bicep-deploys-with-azurite/) post. 
+As with all azurite projects we need a `configuration` and `bicep` folder. If you are not familiar with this have a read of the [Getting Started Wiki Page](https://github.com/NathanKewley/Azurite/wiki/Getting-Started). 
 
 For this instance lets say we have a small project just like the [azurite-sample-project](https://github.com/NathanKewley/azurite-sample-project), which is structured something like the following:
 ```
