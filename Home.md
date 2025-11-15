@@ -9,3 +9,5 @@
 [Azurite Sample Project](https://github.com/NathanKewley/azurite-sample-project)
 
 [Working with Bicep Modules](https://github.com/NathanKewley/Azurite/wiki/Working-with-Bicep-Modules)
+
+[Environment Variables](https://github.com/NathanKewley/Azurite/wiki/Environment-Variables)
