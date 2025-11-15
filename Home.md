@@ -2,13 +2,15 @@
 
 In the background Azurite relies on the [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/?view=azure-cli-latest) and uses [Azure Deployment Stacks](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks?tabs=azure-powershell) for all Bicep deployments.
 
+See the [Azurite Sample Project](https://github.com/NathanKewley/azurite-sample-project) for examples of all features of Azurite.
+
+## Additional Wiki Links
+
 [Getting Started](https://github.com/NathanKewley/Azurite/wiki/Getting-Started)
 
 [Deploy using GitHub Actions](https://github.com/NathanKewley/Azurite/wiki/Deploy-Using-GitHub-Actions)
 
 [Working with Azure Policy](https://github.com/NathanKewley/Azurite/wiki/Working-with-Azure-Policy)
-
-[Azurite Sample Project](https://github.com/NathanKewley/azurite-sample-project)
 
 [Working with Bicep Modules](https://github.com/NathanKewley/Azurite/wiki/Working-with-Bicep-Modules)
 
