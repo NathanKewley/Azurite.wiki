@@ -109,6 +109,7 @@ jobs:
     - uses: azure/login@v1
       with:
         creds: ${{ secrets.AZURE_CREDENTIALS }}
+
     - name: Setup Python
       uses: actions/setup-python@v5
       with:
