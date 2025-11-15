@@ -49,8 +49,7 @@ The **configuration** folder maps closely to the structure of your Azure account
 
 ### Configuration
 
-Starting with the configuration, in my case I will be targeting the **azurite-test** Azure Subscriptions:
-![](/images/subscriptions.png)
+Starting with the configuration, in my case I will be targeting a subscription called: "azurite-test"
 
 This means that I will need a directory under the **configuration** folder that matches the name of the subscription exactly. This looks something like:
 
