@@ -102,9 +102,6 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: [3.8.5]
 
     steps:
     - uses: actions/checkout@v2
@@ -112,21 +109,26 @@ jobs:
     - uses: azure/login@v1
       with:
         creds: ${{ secrets.AZURE_CREDENTIALS }}
-
-    - name: Set up Python ${{ matrix.python-version }}
-      uses: actions/setup-python@v2
+    - name: Setup Python
+      uses: actions/setup-python@v5
       with:
-        python-version: ${{ matrix.python-version }}
+        python-version: "3.12" 
 
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+    # clone the azurite github repo
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        repository: NathanKewley/Azurite 
+        path: Azurite
 
-    # This will need to be built from source as per the main project readme.md for now not pip package is published
-    - name: Install azurite
+    # build and install Azurite into the action container
+    - name: Build and Install Azurite
       run: |
-        pip install azurite
+        cd Azurite
+        pip3 install -r requirements.txt
+        python3 -m build
+        pip3 install dist/azurite-0.0.4-py3-none-any.whl
+        cd ..
 
     - name: Deploy
       run: |
