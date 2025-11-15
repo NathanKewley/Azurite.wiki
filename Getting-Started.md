@@ -1,9 +1,3 @@
-[azurite](https://github.com/NathanKewley/azurite) is an orchestration tool for deploy [Azure Bicep](https://github.com/Azure/bicep) templates into Azure. azurite makes it easy to re-use bicep templates across Subscriptions and Resource Groups. azurite also makes it easy to use deployment outputs as inputs for other deployments. 
-
-In this post we will look at installing azurite, setting up a sample project and creating and deploying an Automation Account in Azure.
-
-There is also a [azurite-sample-project](https://github.com/NathanKewley/azurite-sample-project) for reference.
-
 ## Installing azurite
 
 For now building from source is required. please see the `Building from Source` section in the main repo [README.md](https://github.com/NathanKewley/Azurite/blob/main/README.md)
